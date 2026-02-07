@@ -1,0 +1,24 @@
+
+print(r)
+if r>0.5:
+    print('Tura')
+else:
+    print('yazı')
+
+
+
+
+
+
+
+import random
+zar1 = random.randint(1, 6)
+zar2 = random.randint(1, 6)
+
+print("iki zar:", zar1, zar2)
+if zar1 % 2 == 0 and zar2 % 2 == 0:
+    print("Galatasaray kazandı")
+elif zar1 % 2 == 1 and zar2 % 2 == 1:
+    print("Fenerbahçe kazandı")
+else:
+    print("Berabere")
